@@ -1,57 +1,59 @@
-<!-- Muhammad Nouman | GitHub Profile README -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0a3d62,100:00E0FF&height=240&section=header&text=Muhammad%20Nouman&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Backend%20%26%20AI%20Systems&descSize=18&descColor=cfefff&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:0d2238&height=170&section=header&text=Muhammad%20Nouman&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20AI%20Systems&descSize=16&descColor=8fb4d9&descAlignY=68" width="100%" alt="Muhammad Nouman" />
 
-<a href="https://github.com/MuhammadNouman769">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E0FF&center=true&vCenter=true&width=860&height=50&lines=Building+scalable+APIs+%26+automation+systems;Django+%E2%80%A2+DRF+%E2%80%A2+FastAPI+%E2%80%A2+Celery+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL;Now+leveling+up+into+AI+%2F+ML+Engineering;Founder+%40+XVeraLabs;Clean+code.+Clear+thinking.+Real+impact." alt="Typing SVG" />
-</a>
+<br/>
 
-<br/><br/>
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-<img src="https://komarev.com/ghpvc/?username=MuhammadNouman769&label=Profile%20Views&color=0e75b6&style=flat-square" alt="views" />
-<img src="https://img.shields.io/github/followers/MuhammadNouman769?style=flat-square&logo=github&color=8957e5&labelColor=0d1117" alt="followers" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Full--time%20%7C%20Freelance%20%7C%20Remote-00c853?style=flat-square&labelColor=0d1117" alt="open to work" />
+**Building reliable APIs, async systems and automation. Moving into AI engineering.**
 
-<br/><br/>
-
-<a href="https://xveralabs.pythonanywhere.com/"><img src="https://img.shields.io/badge/XVeraLabs-Visit-00E0FF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d1117" alt="XVeraLabs" /></a>
-<a href="https://www.linkedin.com/in/muhammad-nouman-524ab9360/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:nomannisar769@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/923285774948?text=Hello%20Nouman%2C%20I%20would%20like%20to%20connect%20with%20you!"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://xveralabs.pythonanywhere.com/">XVeraLabs</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/muhammad-nouman-524ab9360/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:nomannisar769@gmail.com">Email</a> &nbsp;·&nbsp;
+<a href="https://wa.me/923285774948?text=Hello%20Nouman%2C%20I%20would%20like%20to%20connect%20with%20you!">WhatsApp</a>
 
 </div>
 
 <br/>
 
----
+## About
 
-## 👨‍💻 About
-
-I'm a **software engineer from Pakistan 🇵🇰** who designs and ships production-grade backends: REST APIs, async job pipelines, and automation systems. I'm currently expanding into **AI / ML engineering** and building **XVeraLabs**, a software house for custom software, AI and cloud products.
+I design and ship production backends: REST APIs, background job pipelines and internal tools. I'm based in Pakistan, founding **XVeraLabs** (a software house for custom software, AI and cloud), and currently focused on LLM applications, RAG and agents.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:target.svg?color=%2300E0FF" height="24" align="center" /> What I Do
-
-<img src="https://api.iconify.design/lucide:server.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Design **scalable REST APIs** (Django, DRF, FastAPI)<br/>
-<img src="https://api.iconify.design/lucide:database.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Model and optimise **relational databases**<br/>
-<img src="https://api.iconify.design/lucide:workflow.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Build **async workflows** with Celery + Redis<br/>
-<img src="https://api.iconify.design/lucide:container.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Ship with **Docker + CI/CD** to cloud<br/>
-<img src="https://api.iconify.design/lucide:layout-dashboard.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Build **custom dashboards** and admin tools
+**Focus**<br/>
+Scalable APIs<br/>
+Async workflows<br/>
+Database design<br/>
+Automation
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### <img src="https://api.iconify.design/lucide:radar.svg?color=%2300E0FF" height="24" align="center" /> Currently
+**Now**<br/>
+AI / ML engineering<br/>
+LLMs, RAG, agents<br/>
+System design<br/>
+Building XVeraLabs
 
-<img src="https://api.iconify.design/lucide:brain-circuit.svg?color=%238957e5" height="18" align="center" />&nbsp; Learning **AI / ML engineering** (LLMs, RAG, agents)<br/>
-<img src="https://api.iconify.design/lucide:rocket.svg?color=%238957e5" height="18" align="center" />&nbsp; Building **XVeraLabs**<br/>
-<img src="https://api.iconify.design/lucide:network.svg?color=%238957e5" height="18" align="center" />&nbsp; Deepening **system design** and async architecture<br/>
-<img src="https://api.iconify.design/lucide:handshake.svg?color=%238957e5" height="18" align="center" />&nbsp; Open to **full-time, freelance and remote** roles
+</td>
+<td width="33%" valign="top">
+
+**Availability**<br/>
+Full-time<br/>
+Freelance<br/>
+Remote<br/>
+<a href="mailto:nomannisar769@gmail.com">Get in touch</a>
 
 </td>
 </tr>
@@ -59,252 +61,140 @@ I'm a **software engineer from Pakistan 🇵🇰** who designs and ships product
 
 <br/>
 
-## 🧠 Tech Stack
+## Stack
 
-<div align="center">
-
-| Layer | Technologies |
+| | |
 |:--|:--|
-| **Backend** | <img src="https://skillicons.dev/icons?i=python,django,fastapi,graphql&perline=10" height="40" align="center"/> &nbsp; Django REST Framework · REST APIs |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&perline=10" height="40" align="center"/> |
-| **Async / Queue** | ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_Queues-DC382D?style=flat-square&logo=redis&logoColor=white) Background Jobs |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&perline=10" height="40" align="center"/> &nbsp; HTMX · Alpine.js · React Native |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,linux,aws,digitalocean,githubactions,git&perline=10" height="40" align="center"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=postman,vscode,pycharm,cursor,jupyter&perline=10" height="40" align="center"/> |
-
-</div>
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) |
+| **Async** | ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white) ![Redis Queues](https://img.shields.io/badge/Redis_Queues-DC382D?style=flat&logo=redis&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat&logo=htmx&logoColor=white) ![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat&logo=alpinedotjs&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) |
+| **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat&logo=digitalocean&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
 
 <br/>
 
-## 🏗️ How I Build Backends
+## Architecture
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0d2238','primaryTextColor':'#e6edf3','primaryBorderColor':'#2f6fa8','lineColor':'#5b8db8','secondaryColor':'#111827','tertiaryColor':'#0b0f19','fontFamily':'Inter, Segoe UI, sans-serif'}}}%%
 flowchart LR
-    A["🌐 Client<br/>React · Mobile"] --> B["🚪 API Gateway<br/>Django REST / FastAPI"]
-    B --> C[("🐘 PostgreSQL")]
-    B <--> D[("⚡ Redis Cache")]
-    B --> E["📨 Celery Workers"]
-    E --> D
-    E --> F["📧 Emails · Reports · Automation"]
-    B --> G["🐳 Docker + CI/CD"] --> H["☁️ AWS / DigitalOcean"]
-
-    style A fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style B fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style C fill:#1b2838,stroke:#8957e5,color:#fff
-    style D fill:#1b2838,stroke:#DC382D,color:#fff
-    style E fill:#1b2838,stroke:#37814A,color:#fff
-    style F fill:#1b2838,stroke:#00E0FF,color:#fff
-    style G fill:#1b2838,stroke:#2496ED,color:#fff
-    style H fill:#1b2838,stroke:#FF9900,color:#fff
+    client["Client<br/><sub>Web · Mobile</sub>"] --> api["API<br/><sub>Django REST / FastAPI</sub>"]
+    api --> db[("PostgreSQL")]
+    api <--> cache[("Redis<br/><sub>cache + broker</sub>")]
+    cache --> worker["Celery workers"]
+    worker --> db
+    worker --> out["Emails · Reports · Automation"]
+    api -.-> ci["Docker · CI/CD"] -.-> cloud["AWS · DigitalOcean"]
 ```
 
 <details>
-<summary><b>🔁 Request lifecycle: how a heavy task is handled asynchronously</b></summary>
+<summary><b>Async request lifecycle</b></summary>
 
 <br/>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0d2238','primaryTextColor':'#e6edf3','primaryBorderColor':'#2f6fa8','lineColor':'#5b8db8','actorBkg':'#0d2238','actorBorder':'#2f6fa8','actorTextColor':'#e6edf3','signalColor':'#8fb4d9','signalTextColor':'#8fb4d9'}}}%%
 sequenceDiagram
     autonumber
-    participant U as Client
-    participant A as Django REST API
-    participant R as Redis (Broker)
-    participant W as Celery Worker
+    participant C as Client
+    participant A as API
+    participant R as Redis
+    participant W as Worker
     participant D as PostgreSQL
 
-    U->>A: POST /api/reports/
-    A->>D: Save task record (status = pending)
-    A->>R: Enqueue job
-    A-->>U: 202 Accepted + task_id
-    R->>W: Deliver job
-    W->>D: Process data, store result (status = done)
-    U->>A: GET /api/reports/{task_id}/
-    A-->>U: 200 OK + result
+    C->>A: POST /api/reports/
+    A->>D: create task (pending)
+    A->>R: enqueue job
+    A-->>C: 202 Accepted + task_id
+    R->>W: deliver job
+    W->>D: process, store result (done)
+    C->>A: GET /api/reports/{task_id}/
+    A-->>C: 200 OK + result
 ```
 
 </details>
 
 <br/>
 
-## 🚀 XVeraLabs: My Software House
+## Selected Work
 
-<div align="center">
+| Project | Description | Stack | |
+|:--|:--|:--|:--|
+| **BTR Mall** | Full-stack e-commerce platform (B2B + B2C) with web and mobile clients | Django REST, React, React Native, PostgreSQL, Docker | [Repo](https://github.com/MuhammadNouman769/BTR-Mall) |
+| **Goallinereport** | Scalable stories and posts platform with background processing | Django, Celery, Redis, PostgreSQL | [Repo](https://github.com/MuhammadNouman769/Goallinereport) |
+| **Electromechanica** | Corporate website for a mechanical and electrical engineering company | Django, PostgreSQL, Bootstrap | [Repo](https://github.com/MuhammadNouman769/onlineshowroom) |
+| **Portfolio** | Personal portfolio and GitHub showcase | HTML, CSS, JavaScript | [Repo](https://github.com/MuhammadNouman769/MuhammadNouman769) |
 
-<a href="https://xveralabs.pythonanywhere.com/">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=800&color=00E0FF&center=true&vCenter=true&width=760&height=50&lines=XVeraLabs;Custom+Software+%E2%80%A2+AI+%E2%80%A2+Cloud+Engineering;From+First+Idea+to+Production" alt="XVeraLabs" />
-</a>
+<br/>
 
-*Web, mobile, e-commerce and AI products for startups, SMEs and enterprises.*
+## XVeraLabs
 
-<table>
-<tr>
-<td align="center" width="33%">
+[**XVeraLabs**](https://xveralabs.pythonanywhere.com/) is my software house, building web, mobile, e-commerce and AI products for startups, SMEs and enterprises.
 
-### 💻 Custom Software
-Web apps, mobile apps, admin dashboards, APIs & integrations
+| Custom Software | AI & Automation | Cloud & DevOps |
+|:--|:--|:--|
+| Web and mobile apps, dashboards, APIs, integrations | Chatbots, RAG assistants, agents, workflow automation | Migration, CI/CD, Docker, monitoring, IaC |
+| **E-Commerce** | **Data & Analytics** | **Consulting & MVPs** |
+| Stores, marketplaces, recommendation engines | Reporting, data engineering, scraping | Product and tech strategy, MVP development, QA |
 
-</td>
-<td align="center" width="33%">
+**Process:** Discover → Design → Build → Launch & Support
 
-### 🤖 AI & Automation
-Chatbots, RAG assistants, AI agents & workflow automation
+[Visit website](https://xveralabs.pythonanywhere.com/) &nbsp;·&nbsp; [Book a free consultation](https://xveralabs.pythonanywhere.com/contact/contact-us/)
 
-</td>
-<td align="center" width="33%">
+<br/>
 
-### ☁️ Cloud & DevOps
-Migration, CI/CD, Docker, monitoring, infrastructure as code
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 🛒 E-Commerce
-Online stores, marketplaces, recommendation engines
-
-</td>
-<td align="center">
-
-### 📊 Data & Analytics
-Dashboards, reporting, data engineering & scraping
-
-</td>
-<td align="center">
-
-### 🧭 Consulting & MVPs
-Product & tech strategy, MVP development, QA & testing
-
-</td>
-</tr>
-</table>
+## Roadmap
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0d2238','primaryTextColor':'#e6edf3','primaryBorderColor':'#2f6fa8','lineColor':'#5b8db8'}}}%%
 flowchart LR
-    A["🔍 Discover"] --> B["🎨 Design"] --> C["🛠️ Build"] --> D["🚀 Launch & Support"]
-    style A fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style B fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style C fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style D fill:#0a3d62,stroke:#00E0FF,color:#fff
+    a["Python · Django<br/>DRF · Celery · Redis"] --> b["FastAPI<br/>System design"] --> c["ML fundamentals<br/>NumPy · Pandas · scikit-learn"] --> d["LLMs · RAG<br/>Embeddings · Vector DBs"] --> e["Agents<br/>Production AI APIs"]
+    classDef done fill:#0f3d2e,stroke:#2ea043,color:#e6edf3
+    classDef active fill:#0d2238,stroke:#2f6fa8,color:#e6edf3
+    classDef next fill:#161b22,stroke:#6e7681,color:#9da7b3,stroke-dasharray: 4 3
+    class a done
+    class b,c active
+    class d,e next
 ```
 
-<a href="https://xveralabs.pythonanywhere.com/"><img src="https://img.shields.io/badge/🌐%20Visit%20XVeraLabs-00E0FF?style=for-the-badge&labelColor=0d1117" alt="Visit" /></a>
-<a href="https://xveralabs.pythonanywhere.com/contact/contact-us/"><img src="https://img.shields.io/badge/💬%20Free%20Consultation-8957e5?style=for-the-badge&labelColor=0d1117" alt="Consultation" /></a>
-
-</div>
+<sub>Solid green: done · Blue: in progress · Dashed: next</sub>
 
 <br/>
 
-## 🏆 Featured Projects
+## GitHub Activity
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 🛒 BTR Mall
-**Full-stack e-commerce (B2B + B2C)**
-Django REST API · React web app · React Native mobile app
-
-<img src="https://skillicons.dev/icons?i=django,react,postgres,docker" /><br/><br/>
-<a href="https://github.com/MuhammadNouman769/BTR-Mall"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
-
-</td>
-<td align="center" width="50%">
-
-### 📰 Goallinereport
-**Scalable stories & posts platform**
-Django with Celery background tasks and Redis
-
-<img src="https://skillicons.dev/icons?i=python,django,redis,postgres" /><br/><br/>
-<a href="https://github.com/MuhammadNouman769/Goallinereport"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 🏭 Electromechanica
-**Corporate website for a Mechanical & Electrical Engineering company**
-Django with a PostgreSQL backend
-
-<img src="https://skillicons.dev/icons?i=python,django,postgres,bootstrap" /><br/><br/>
-<a href="https://github.com/MuhammadNouman769/onlineshowroom"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
-
-</td>
-<td align="center" width="50%">
-
-### 🎨 Portfolio
-**Personal portfolio & GitHub showcase**
-Clean, responsive and lightweight
-
-<img src="https://skillicons.dev/icons?i=html,css,js,git" /><br/><br/>
-<a href="https://github.com/MuhammadNouman769/MuhammadNouman769"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-## 🧭 Roadmap: Backend → AI Engineer
-
-```mermaid
-flowchart LR
-    A["✅ Python & Django<br/>DRF · Celery · Redis"] --> B["🔄 FastAPI &<br/>System Design"]
-    B --> C["🔄 ML Fundamentals<br/>NumPy · Pandas · scikit-learn"]
-    C --> D["🎯 LLMs & RAG<br/>Embeddings · Vector DBs"]
-    D --> E["🎯 AI Agents &<br/>Production AI APIs"]
-
-    style A fill:#0b6e4f,stroke:#00c853,color:#fff
-    style B fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style C fill:#0a3d62,stroke:#00E0FF,color:#fff
-    style D fill:#3a2a6b,stroke:#8957e5,color:#fff
-    style E fill:#3a2a6b,stroke:#8957e5,color:#fff
-```
-
-<sub>✅ Done &nbsp;·&nbsp; 🔄 In progress &nbsp;·&nbsp; 🎯 Next</sub>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadNouman769&theme=tokyonight&hide_border=true&border_radius=14&date_format=M+j%5B%2C+Y%5D" height="170" alt="streak" />
-
-<br/>
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=MuhammadNouman769&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=14&include_all_commits=true&custom_title=Muhammad's+GitHub+Stats" height="190" alt="stats" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=MuhammadNouman769&layout=compact&theme=tokyonight&hide_border=true&border_radius=14&langs_count=8" height="190" alt="top langs" />
-
-<br/>
-
-<img src="https://ghchart.rshah.org/00E0FF/MuhammadNouman769" width="95%" alt="Contribution chart" />
-
-</div>
-
-<br/>
-
-## 🤝 Let's Work Together
-
-<div align="center">
-
-> 💬 *"Build systems that scale, write code that lasts, and design logic that inspires."*
-
-<a href="mailto:nomannisar769@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muhammad-nouman-524ab9360/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/MuhammadNouman769"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://xveralabs.pythonanywhere.com/"><img src="https://img.shields.io/badge/XVeraLabs-00E0FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://wa.me/923285774948?text=Hello%20Nouman%2C%20I%20would%20like%20to%20connect%20with%20you!"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=MuhammadNouman769&show_icons=true&count_private=true&theme=github_dark&hide_border=true&border_radius=10&include_all_commits=true&title_color=58a6ff&icon_color=58a6ff" height="180" alt="GitHub stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=MuhammadNouman769&layout=compact&theme=github_dark&hide_border=true&border_radius=10&langs_count=8&title_color=58a6ff" height="180" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=17&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by+%E2%9C%A8;Let's+build+something+great+together+%F0%9F%9A%80" alt="footer typing" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadNouman769&theme=github-dark-blue&hide_border=true&border_radius=10" height="150" alt="Streak" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00E0FF&height=110&section=footer" width="100%" alt="footer" />
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/2f81f7/MuhammadNouman769" width="95%" alt="Contribution chart" />
+
+</div>
+
+<br/>
+
+## Contact
+
+<div align="center">
+
+<a href="mailto:nomannisar769@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/muhammad-nouman-524ab9360/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://github.com/MuhammadNouman769"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://wa.me/923285774948?text=Hello%20Nouman%2C%20I%20would%20like%20to%20connect%20with%20you!"><img src="https://img.shields.io/badge/WhatsApp-0d1117?style=flat&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a>
+<a href="https://xveralabs.pythonanywhere.com/"><img src="https://img.shields.io/badge/XVeraLabs-0d1117?style=flat&logo=googlechrome&logoColor=58a6ff" alt="XVeraLabs" /></a>
+
+<br/><br/>
+
+<sub>Build systems that scale, write code that lasts.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:0d2238&height=60&section=footer" width="100%" alt="" />
 
 </div>
