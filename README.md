@@ -35,21 +35,23 @@ I'm a **software engineer from Pakistan 🇵🇰** who designs and ships product
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 What I Do
-- Design **scalable REST APIs** (Django, DRF, FastAPI)
-- Model and optimise **relational databases**
-- Build **async workflows** with Celery + Redis
-- Ship with **Docker + CI/CD** to cloud
-- Build **custom dashboards** and admin tools
+### <img src="https://api.iconify.design/lucide:target.svg?color=%2300E0FF" height="24" align="center" /> What I Do
+
+<img src="https://api.iconify.design/lucide:server.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Design **scalable REST APIs** (Django, DRF, FastAPI)<br/>
+<img src="https://api.iconify.design/lucide:database.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Model and optimise **relational databases**<br/>
+<img src="https://api.iconify.design/lucide:workflow.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Build **async workflows** with Celery + Redis<br/>
+<img src="https://api.iconify.design/lucide:container.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Ship with **Docker + CI/CD** to cloud<br/>
+<img src="https://api.iconify.design/lucide:layout-dashboard.svg?color=%2300E0FF" height="18" align="center" />&nbsp; Build **custom dashboards** and admin tools
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Currently
-- 🧠 Learning **AI / ML engineering** (LLMs, RAG, agents)
-- 🚀 Building **XVeraLabs**
-- ⚙️ Deepening **system design** and async architecture
-- 🤝 Open to **full-time, freelance and remote** roles
+### <img src="https://api.iconify.design/lucide:radar.svg?color=%2300E0FF" height="24" align="center" /> Currently
+
+<img src="https://api.iconify.design/lucide:brain-circuit.svg?color=%238957e5" height="18" align="center" />&nbsp; Learning **AI / ML engineering** (LLMs, RAG, agents)<br/>
+<img src="https://api.iconify.design/lucide:rocket.svg?color=%238957e5" height="18" align="center" />&nbsp; Building **XVeraLabs**<br/>
+<img src="https://api.iconify.design/lucide:network.svg?color=%238957e5" height="18" align="center" />&nbsp; Deepening **system design** and async architecture<br/>
+<img src="https://api.iconify.design/lucide:handshake.svg?color=%238957e5" height="18" align="center" />&nbsp; Open to **full-time, freelance and remote** roles
 
 </td>
 </tr>
