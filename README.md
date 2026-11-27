@@ -1,6 +1,18 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Muhammad Nouman, Software Engineer" />
+<h1>Muhammad Nouman</h1>
+
+<img src="https://img.shields.io/badge/SOFTWARE%20ENGINEER-BACKEND%20%C2%B7%20AI%20SYSTEMS-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Software Engineer" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-Django-092E20?style=for-the-badge&labelColor=092E20&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/-DRF-A30000?style=for-the-badge&labelColor=A30000&logo=django&logoColor=white" alt="DRF" />
+<img src="https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&labelColor=009688&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/-Celery-37814A?style=for-the-badge&labelColor=37814A&logo=celery&logoColor=white" alt="Celery" />
+<img src="https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&labelColor=DC382D&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&labelColor=4169E1&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&labelColor=2496ED&logo=docker&logoColor=white" alt="Docker" />
 
 **Building reliable APIs, async systems and automation. Moving into AI engineering.**
 
@@ -11,9 +23,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-about.svg" alt="About" /></h2>
+<h2><img src="https://img.shields.io/badge/01-ABOUT-0d2238?style=for-the-badge&labelColor=1f6feb" alt="About" /></h2>
 
 I design and ship production backends: REST APIs, background job pipelines and internal tools. I'm based in Pakistan, founding **XVeraLabs** (a software house for custom software, AI and cloud), and currently focused on LLM applications, RAG and agents.
 
@@ -49,9 +59,7 @@ Remote<br/>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-stack.svg" alt="Tech Stack" /></h2>
+<h2><img src="https://img.shields.io/badge/02-TECH%20STACK-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Tech Stack" /></h2>
 
 | | |
 |:--|:--|
@@ -62,9 +70,7 @@ Remote<br/>
 | **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat&logo=digitalocean&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-architecture.svg" alt="Architecture" /></h2>
+<h2><img src="https://img.shields.io/badge/03-ARCHITECTURE-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Architecture" /></h2>
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#0d2238','primaryTextColor':'#e6edf3','primaryBorderColor':'#2f6fa8','lineColor':'#5b8db8','secondaryColor':'#111827','tertiaryColor':'#0b0f19','fontFamily':'Inter, Segoe UI, sans-serif'}}}%%
@@ -105,9 +111,7 @@ sequenceDiagram
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-work.svg" alt="Selected Work" /></h2>
+<h2><img src="https://img.shields.io/badge/04-SELECTED%20WORK-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Selected Work" /></h2>
 
 | Project | Description | Stack | |
 |:--|:--|:--|:--|
@@ -116,9 +120,7 @@ sequenceDiagram
 | **Electromechanica** | Corporate website for a mechanical and electrical engineering company | Django, PostgreSQL, Bootstrap | [Repo](https://github.com/MuhammadNouman769/onlineshowroom) |
 | **Portfolio** | Personal portfolio and GitHub showcase | HTML, CSS, JavaScript | [Repo](https://github.com/MuhammadNouman769/MuhammadNouman769) |
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-xveralabs.svg" alt="XVeraLabs" /></h2>
+<h2><img src="https://img.shields.io/badge/05-XVERALABS-0d2238?style=for-the-badge&labelColor=1f6feb" alt="XVeraLabs" /></h2>
 
 [**XVeraLabs**](https://xveralabs.pythonanywhere.com/) is my software house, building web, mobile, e-commerce and AI products for startups, SMEs and enterprises.
 
@@ -132,9 +134,7 @@ sequenceDiagram
 
 [Visit website](https://xveralabs.pythonanywhere.com/) &nbsp;·&nbsp; [Book a free consultation](https://xveralabs.pythonanywhere.com/contact/contact-us/)
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-roadmap.svg" alt="Roadmap" /></h2>
+<h2><img src="https://img.shields.io/badge/06-ROADMAP-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Roadmap" /></h2>
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#0d2238','primaryTextColor':'#e6edf3','primaryBorderColor':'#2f6fa8','lineColor':'#5b8db8'}}}%%
@@ -150,9 +150,7 @@ flowchart LR
 
 <sub>Solid green: done · Blue: in progress · Dashed: next</sub>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-activity.svg" alt="GitHub Activity" /></h2>
+<h2><img src="https://img.shields.io/badge/07-GITHUB%20ACTIVITY-0d2238?style=for-the-badge&labelColor=1f6feb" alt="GitHub Activity" /></h2>
 
 <div align="center">
 
@@ -169,9 +167,7 @@ flowchart LR
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<h2><img src="assets/section-contact.svg" alt="Contact" /></h2>
+<h2><img src="https://img.shields.io/badge/08-CONTACT-0d2238?style=for-the-badge&labelColor=1f6feb" alt="Contact" /></h2>
 
 <div align="center">
 
@@ -183,6 +179,6 @@ flowchart LR
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Open to full-time, freelance and remote work" />
+<img src="https://img.shields.io/badge/OPEN%20TO-FULL--TIME%20%C2%B7%20FREELANCE%20%C2%B7%20REMOTE-2ea043?style=for-the-badge&labelColor=0d1117" alt="Open to work" />
 
 </div>
